@@ -27,7 +27,7 @@ jobs:
         env:
           # The repository name, with a slash on each side.
           SITE_BASE: /social-engineering-workshop/
-      - run: touch dist/client/.nojekyll
+      - run: find . -name "index.html" -not -path "./node_modules/*" -maxdepth 4; ls -la dist .output 2>/dev/null
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/client
