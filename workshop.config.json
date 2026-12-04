@@ -1,0 +1,15 @@
+{
+  "showWhichAnswersAreWrong": true,
+  "questions": [
+    { "question": "What species am I?", "answers": ["banana slug"] },
+    { "question": "What year did I become the official mascot?", "answers": ["1986"] },
+    { "question": "What is my motto?", "answers": ["fiat slug"] },
+    { "question": "What is my top speed, in inches a minute?", "answers": ["6.5", "6.5 inches", "6.5 inches a minute", "6.5 inches per minute"] },
+    { "question": "Which animal was almost the mascot instead of me?", "answers": ["sea lion", "sea lions", "the sea lion", "the sea lions"] },
+    { "question": "What is my favorite weather?", "answers": ["fog", "fog then rain", "fog and rain"] },
+    { "question": "Which library is my favorite study spot?", "answers": ["mchenry", "mchenry library"] },
+    { "question": "What year did my T-shirt appear in a famous movie?", "answers": ["1994"] },
+    { "question": "Which field do I cheer from on game day?", "answers": ["east field", "the east field"] },
+    { "question": "On what day did I finally arrive at class?", "answers": ["thursday"] }
+  ]
+}
