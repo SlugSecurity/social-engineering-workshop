@@ -30,7 +30,7 @@ jobs:
       - run: find . -name "index.html" -not -path "./node_modules/*" -maxdepth 4; ls -la dist .output 2>/dev/null
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/client
+          path: .output/public
   deploy:
     needs: build
     runs-on: ubuntu-latest
